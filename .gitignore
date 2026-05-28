@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.so
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Docker
+Dockerfile.save
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
