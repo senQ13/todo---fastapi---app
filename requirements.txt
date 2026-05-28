@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+databases
+asyncpg
+bcrypt
+python-jose
+pytest
+pytest-asyncio
+httpx
